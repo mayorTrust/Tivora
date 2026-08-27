@@ -1,0 +1,164 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "User profile with roles and saved preferences",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "displayName": { "type": "string", "maxLength": 100 },
+        "role": { "type": "string", "enum": ["customer", "admin"] },
+        "phone": { "type": "string", "maxLength": 30 },
+        "address": { "type": "string", "maxLength": 200 },
+        "wishlist": { "type": "array" },
+        "createdAt": { "type": "number" },
+        "updatedAt": { "type": "number" }
+      },
+      "required": ["uid", "email", "role"]
+    },
+    "Admin": {
+      "title": "Admin",
+      "description": "Admin identity marker",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "assignedAt": { "type": "number" }
+      },
+      "required": ["uid", "email"]
+    },
+    "Car": {
+      "title": "Car",
+      "description": "Showroom vehicle inventory",
+      "type": "object",
+      "properties": {
+        "brand": { "type": "string" },
+        "model": { "type": "string" },
+        "year": { "type": "number" },
+        "price": { "type": "number" },
+        "category": { "type": "string" },
+        "acceleration": { "type": "string" },
+        "horsepower": { "type": "string" },
+        "range": { "type": "string" },
+        "topSpeed": { "type": "string" },
+        "transmission": { "type": "string" },
+        "fuelType": { "type": "string" },
+        "availability": { "type": "string" },
+        "featured": { "type": "boolean" },
+        "description": { "type": "string" },
+        "color": { "type": "string" },
+        "interiorColor": { "type": "string" },
+        "driveType": { "type": "string" },
+        "images": { "type": "array" },
+        "createdAt": { "type": "number" }
+      },
+      "required": ["brand", "model", "price", "category"]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Vehicle bespoke allocation reservation",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "userEmail": { "type": "string" },
+        "userName": { "type": "string" },
+        "userPhone": { "type": "string" },
+        "carId": { "type": "string" },
+        "carName": { "type": "string" },
+        "carImage": { "type": "string" },
+        "totalPrice": { "type": "number" },
+        "depositPaid": { "type": "number" },
+        "deliveryMethod": { "type": "string" },
+        "orderStatus": { "type": "string" },
+        "createdAt": { "type": "number" }
+      },
+      "required": ["userId", "carId", "carName", "totalPrice", "orderStatus"]
+    },
+    "TestDrive": {
+      "title": "TestDrive",
+      "description": "VIP Test drive booking appointment",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "userEmail": { "type": "string" },
+        "userName": { "type": "string" },
+        "userPhone": { "type": "string" },
+        "carId": { "type": "string" },
+        "carName": { "type": "string" },
+        "location": { "type": "string" },
+        "date": { "type": "string" },
+        "time": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "number" }
+      },
+      "required": ["carName", "location", "date", "time", "status"]
+    },
+    "TradeIn": {
+      "title": "TradeIn",
+      "description": "Vehicle appraisal and trade-in valuation",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "userEmail": { "type": "string" },
+        "userName": { "type": "string" },
+        "make": { "type": "string" },
+        "model": { "type": "string" },
+        "year": { "type": "number" },
+        "mileage": { "type": "number" },
+        "condition": { "type": "string" },
+        "estimatedValue": { "type": "number" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "number" }
+      },
+      "required": ["make", "model", "year", "estimatedValue"]
+    },
+    "Payment": {
+      "title": "Payment",
+      "description": "Paystack transaction audit and escrow records",
+      "type": "object",
+      "properties": {
+        "reference": { "type": "string" },
+        "amount": { "type": "number" },
+        "currency": { "type": "string" },
+        "customerEmail": { "type": "string" },
+        "userId": { "type": "string" },
+        "carId": { "type": "string" },
+        "carName": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "number" }
+      },
+      "required": ["reference", "amount", "customerEmail", "status"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "User profile with role, contact info, and wishlist"
+    },
+    "/admins/{adminId}": {
+      "schema": "Admin",
+      "description": "Admin authorization markers"
+    },
+    "/cars/{carId}": {
+      "schema": "Car",
+      "description": "Vehicle showroom inventory"
+    },
+    "/orders/{orderId}": {
+      "schema": "Order",
+      "description": "Vehicle reservation allocations"
+    },
+    "/testDrives/{testDriveId}": {
+      "schema": "TestDrive",
+      "description": "Test drive bookings"
+    },
+    "/tradeIns/{tradeInId}": {
+      "schema": "TradeIn",
+      "description": "Trade-in appraisal submissions"
+    },
+    "/payments/{paymentId}": {
+      "schema": "Payment",
+      "description": "Payment transactions and escrow records"
+    }
+  }
+}

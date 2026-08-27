@@ -1,0 +1,10 @@
+{
+  "name": "Remix TÎVØRĄ",
+  "description": "Luxury Car E-Commerce Platform with Cipher Intelligent Voice AI",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

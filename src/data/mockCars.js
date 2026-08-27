@@ -1,0 +1,172 @@
+/**
+ * Curated Mock Showroom & Concept Showcase Vehicles
+ * Displayed alongside live Firestore inventory in the TÎVØRĄ Showroom
+ */
+import smokeHeroBg from '../assets/images/tivora_smoke_hero_bg_1787783485240.jpg';
+
+export const MOCK_SHOWROOM_CARS = [
+  {
+    id: 'mock-tivora-vision',
+    brand: 'TÎVØRĄ',
+    model: 'Vision Chironex Hyper-GT',
+    year: 2026,
+    price: 320000,
+    images: [
+      smokeHeroBg,
+      'https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?q=80&w=2070&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1503376713919-4876b668d2f5?q=80&w=2070&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1617788138017-80ad40651399?q=80&w=2070&auto=format&fit=crop'
+    ],
+    category: 'Concept Hyper-GT',
+    acceleration: '1.75s 0-60',
+    horsepower: '1450 hp',
+    range: '520 mi',
+    topSpeed: '235 mph',
+    transmission: 'Direct Drive with Torque Vectoring',
+    fuelType: 'Solid-State Electric',
+    availability: 'Showroom Prototype',
+    featured: true,
+    isMock: true,
+    source: 'mock',
+    badgeLabel: 'Concept Prototype',
+    description: 'Next-generation solid-state battery architecture featuring morphing carbon aerodynamics and an augmented glass canopy.',
+    color: 'Liquid Mercury & Forged Gold',
+    interiorColor: 'Alcantara Obsidian & Champagne Carbon',
+    driveType: 'Quad-Motor AWD'
+  },
+  {
+    id: 'mock-rimac-nevera',
+    brand: 'Rimac',
+    model: 'Nevera Time Attack',
+    year: 2025,
+    price: 2400000,
+    images: [
+      'https://images.unsplash.com/photo-1617788138017-80ad40651399?q=80&w=2070&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?q=80&w=2070&auto=format&fit=crop'
+    ],
+    category: 'Electric Hypercar',
+    acceleration: '1.74s 0-60',
+    horsepower: '1914 hp',
+    range: '300 mi',
+    topSpeed: '258 mph',
+    transmission: 'Single-Speed Independent Gearboxes',
+    fuelType: 'Electric',
+    availability: 'Showroom Showcase',
+    featured: true,
+    isMock: true,
+    source: 'mock',
+    badgeLabel: 'Exhibition Model',
+    description: 'Record-shattering all-electric hypercar featuring four custom liquid-cooled permanent magnet electric motors.',
+    color: 'Squadron Black & Electric Green',
+    interiorColor: 'Black Carbon & Alcantara',
+    driveType: 'All-Wheel Torque Vectoring'
+  },
+  {
+    id: 'mock-ferrari-daytona',
+    brand: 'Ferrari',
+    model: 'Daytona SP3 Icona',
+    year: 2025,
+    price: 2250000,
+    images: [
+      'https://images.unsplash.com/photo-1503376713919-4876b668d2f5?q=80&w=2070&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?q=80&w=2070&auto=format&fit=crop'
+    ],
+    category: 'Bespoke Icona',
+    acceleration: '2.85s 0-60',
+    horsepower: '829 hp',
+    range: '280 mi',
+    topSpeed: '211 mph',
+    transmission: '7-Speed Dual-Clutch F1',
+    fuelType: 'Gasoline V12',
+    availability: 'Showroom Showcase',
+    featured: true,
+    isMock: true,
+    source: 'mock',
+    badgeLabel: 'Limited Heritage',
+    description: 'Naturally aspirated 6.5-liter mid-rear V12 masterpiece paying homage to the historic 1967 24 Hours of Daytona.',
+    color: 'Rosso Corsa Speciale',
+    interiorColor: 'Blu Scuro Alcantara',
+    driveType: 'RWD'
+  },
+  {
+    id: 'mock-aston-valkyrie',
+    brand: 'Aston Martin',
+    model: 'Valkyrie AMR Pro',
+    year: 2025,
+    price: 3500000,
+    images: [
+      'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=2070&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1508974239320-0a029497e820?q=80&w=2070&auto=format&fit=crop'
+    ],
+    category: 'Track Weapon',
+    acceleration: '2.3s 0-60',
+    horsepower: '1000 hp',
+    range: '240 mi',
+    topSpeed: '225 mph',
+    transmission: '7-Speed Paddle Shift',
+    fuelType: 'Cosworth 6.5L V12',
+    availability: 'Showroom Prototype',
+    featured: false,
+    isMock: true,
+    source: 'mock',
+    badgeLabel: 'Track Prototype',
+    description: 'Track-only extreme hypercar co-engineered with Formula 1 aerodynamics generating over twice its weight in downforce.',
+    color: 'Stirling Green & AMR Lime',
+    interiorColor: 'Pure Carbon Fiber Race Shell',
+    driveType: 'RWD'
+  },
+  {
+    id: 'mock-tivora-monolith',
+    brand: 'TÎVØRĄ',
+    model: 'Apex Monolith Grand Coupé',
+    year: 2026,
+    price: 480000,
+    images: [
+      'https://images.unsplash.com/photo-1631295868223-63265b40d9e4?q=80&w=2070&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?q=80&w=2070&auto=format&fit=crop'
+    ],
+    category: 'Ultra-Luxury Coupé',
+    acceleration: '2.0s 0-60',
+    horsepower: '1200 hp',
+    range: '490 mi',
+    topSpeed: '215 mph',
+    transmission: 'Direct Dual-Vector',
+    fuelType: 'Electric',
+    availability: 'Showroom Showcase',
+    featured: false,
+    isMock: true,
+    source: 'mock',
+    badgeLabel: 'Atelier Edition',
+    description: 'Hand-sculpted brushed obsidian titanium body with starlight diamond weave roof and soundstage active acoustic cabin.',
+    color: 'Brushed Obsidian Titanium',
+    interiorColor: 'Cognac Saddle & Nordic Walnut',
+    driveType: 'AWD'
+  },
+  {
+    id: 'mock-bugatti-mistral',
+    brand: 'Bugatti',
+    model: 'W16 Mistral Roadster',
+    year: 2025,
+    price: 5000000,
+    images: [
+      'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=2070&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1563720223185-11003d516935?q=80&w=2070&auto=format&fit=crop'
+    ],
+    category: 'Open-Top Hypercar',
+    acceleration: '2.4s 0-60',
+    horsepower: '1600 hp',
+    range: '290 mi',
+    topSpeed: '261 mph',
+    transmission: '7-Speed Dual-Clutch',
+    fuelType: 'Quad-Turbo W16',
+    availability: 'Showroom Showcase',
+    featured: false,
+    isMock: true,
+    source: 'mock',
+    badgeLabel: 'Collector Exhibition',
+    description: 'The ultimate open-top roadster celebrating the legendary quad-turbo W16 engine with bespoke coachbuilt details.',
+    color: 'Warm Titanium & French Racing Blue',
+    interiorColor: 'Woven Amber Leather',
+    driveType: 'AWD'
+  }
+];
